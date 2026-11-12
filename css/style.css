@@ -1,0 +1,19 @@
+body{
+    height: 100vh;
+    width: 100%;
+    margin: 0;
+}
+
+
+header{
+    outline: 1px solid #000000;
+    margin: 0 15px 0 15px;
+    height: 10vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+h1{
+    margin: 0;
+}
